@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thesis Help Pakistan | Structured Academic Assistance</title>
+    <meta name="description" content="Professional academic consultancy in Pakistan for BS, MS, and PhD researchers. Thesis support, data analysis, and editing aligned with university standards.">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --primary-navy: #1E3A8A;
+            --primary-dark: #172554;
+            --accent-gold: #C2A470;
+            --whatsapp-green: #25D366;
+            --bg-offwhite: #F9FAFB;
+            --bg-white: #FFFFFF;
+            --text-dark: #111827;
+            --text-gray: #4B5563;
+            --border-light: #E5E7EB;
+            --shadow-subtle: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            --container-width: 1100px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-white);
+            color: var(--text-dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-navy);
+            line-height: 1.3;
+        }
+
+        a { text-decoration: none; }
+        ul { list-style: none; }
+
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- BUTTONS --- */
+        .btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            padding: 12px 24px;
+            border-radius: 4px;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            gap: 8px;
+            border: none;
+        }
+
+        .btn-navy {
+            background-color: var(--primary-navy);
+            color: white;
+            border: 1px solid var(--primary-navy);
+        }
+        .btn-navy:hover { background-color: var(--primary-dark); transform: translateY(-1px); }
+
+        .btn-whatsapp {
+            background-color: var(--whatsapp-green);
+            color: white;
+        }
+        .btn-whatsapp:hover { background-color: #1EB954; transform: translateY(-1px); }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-navy);
+            border: 1px solid var(--primary-navy);
+        }
+        .btn-outline:hover { background-color: #F3F4F6; }
+
+        .btn-sm { padding: 8px 16px; font-size: 0.85rem; }
+
+        /* --- LAYOUT UTILITIES --- */
+        .section-padding { padding: 80px 0; }
+        .bg-offwhite { background-color: var(--bg-offwhite); }
+        .text-center { text-align: center; }
+        
+        .section-header {
+            max-width: 700px;
+            margin: 0 auto 40px auto;
+            text-align: center;
+        }
+        .section-header h2 { font-size: 2.2rem; margin-bottom: 15px; }
+        .section-header p { color: var(--text-gray); font-size: 1.05rem; }
+
+        /* --- 1. ACADEMIC TRUST BAR --- */
+        .trust-bar {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 10px 0;
+            font-size: 0.85rem;
+            border-bottom: 3px solid var(--accent-gold);
+        }
+        .trust-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .trust-item { display: flex; align-items: center; gap: 8px; }
+        .trust-item i { color: var(--accent-gold); }
+        .trust-link { color: white; font-weight: 600; display: flex; align-items: center; gap: 6px; }
+
+        /* --- 2. HERO SECTION --- */
+        .hero {
+            padding: 80px 0;
+            background: white;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+        .hero-lead {
+            font-size: 1.1rem;
+            color: var(--text-gray);
+            margin-bottom: 30px;
+            border-left: 4px solid var(--accent-gold);
+            padding-left: 20px;
+        }
+        .reassurance-list { margin-bottom: 35px; }
+        .reassurance-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+        .reassurance-item i { color: var(--primary-navy); }
+        .hero-actions { display: flex; gap: 15px; flex-wrap: wrap; }
+
+        /* Video Placeholder */
+        .video-placeholder {
+            background: linear-gradient(145deg, #1E3A8A 0%, #0F172A 100%);
+            border-radius: 6px;
+            aspect-ratio: 16/9;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            position: relative;
+            cursor: pointer;
+            border: 1px solid var(--border-light);
+            overflow: hidden;
+        }
+           .video-placeholder video {
+           width: 100%;
+           height: 100%;
+           object-fit: cover;
+       }
+        .play-icon { font-size: 3rem; margin-bottom: 15px; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.3)); }
+        .video-label { font-family: 'Playfair Display', serif; font-size: 1.1rem; text-align: center; padding: 0 20px; }
+
+        /* --- 3. AUTHORITY (6 CARDS) --- */
+        .authority { background-color: var(--bg-offwhite); }
+        .auth-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .auth-card {
+            background: white;
+            padding: 30px;
+            border-radius: 4px;
+            border: 1px solid var(--border-light);
+            text-align: center;
+            transition: transform 0.2s;
+            height: 100%;
+        }
+        .auth-card:hover { transform: translateY(-3px); border-color: var(--accent-gold); }
+        .auth-icon { font-size: 2rem; color: var(--primary-navy); margin-bottom: 15px; }
+        .auth-card h3 { font-size: 1.1rem; margin-bottom: 10px; font-family: 'Inter', sans-serif; font-weight: 600; }
+        .auth-card p { font-size: 0.9rem; color: var(--text-gray); }
+
+        /* --- 4. COMPACT SMART CALCULATOR & FORM --- */
+        .calculator-section {
+            background-color: white;
+            border-bottom: 1px solid var(--border-light);
+            padding: 50px 0;
+        }
+        .calc-wrapper {
+            background: white;
+            border: 1px solid var(--border-light);
+            border-radius: 8px;
+            max-width: 800px;
+            margin: 0 auto;
+            box-shadow: var(--shadow-subtle);
+            overflow: hidden;
+        }
+        
+        /* Calculator Grid */
+        .calc-body {
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .calc-field { margin-bottom: 5px; }
+        .calc-field label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 6px;
+        }
+        .calc-input, .calc-textarea {
+            width: 100%;
+            padding: 10px;
+            font-size: 0.9rem;
+            border: 1px solid var(--border-light);
+            border-radius: 4px;
+            background: #F9FAFB;
+            color: var(--text-dark);
+            font-family: 'Inter', sans-serif;
+        }
+        .calc-textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+        .calc-input:focus, .calc-textarea:focus { outline: none; border-color: var(--primary-navy); background: white; }
+        .calc-input:disabled { background-color: #E5E7EB; color: #9CA3AF; cursor: not-allowed; }
+
+        /* Result Bar */
+        .calc-footer {
+            background-color: #F3F4F6;
+            border-top: 1px solid #E5E7EB;
+            padding: 20px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .calc-result-text {
+            font-size: 0.8rem;
+            color: var(--text-gray);
+            max-width: 60%;
+        }
+        .calc-result-text i { color: var(--primary-navy); margin-right: 5px; }
+        
+        .calc-price-display { text-align: right; }
+        .price-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--text-gray);
+            display: block;
+            margin-bottom: 2px;
+        }
+        .price-value {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary-navy);
+            line-height: 1;
+        }
+
+        /* --- NEW CONTACT FORM & CONTEXT STYLES --- */
+        .calc-contact-section {
+            padding: 20px 30px;
+            background: white;
+            border-top: 1px solid #E5E7EB;
+        }
+        .contact-header {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary-navy);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* Contact Fields Grid */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* Academic Context Block */
+        .academic-context-block {
+            margin-top: 20px;
+            border-top: 1px dashed #E5E7EB;
+            padding-top: 20px;
+        }
+        .academic-context-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        #submission-feedback {
+            margin-top: 10px;
+            font-size: 0.85rem;
+            text-align: center;
+        }
+        .feedback-success { color: #166534; background: #DCFCE7; padding: 10px; border-radius: 4px; }
+        .feedback-error { color: #991B1B; background: #FEE2E2; padding: 10px; border-radius: 4px; }
+
+        /* CTA Wrapper */
+        .calc-cta-wrapper {
+            text-align: center;
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            align-items: center;
+        }
+        .link-subtle {
+            font-size: 0.9rem;
+            color: var(--text-gray);
+            text-decoration: underline;
+        }
+        .link-subtle:hover { color: var(--primary-navy); }
+
+        /* --- 5. SERVICES --- */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .service-card {
+            padding: 25px;
+            border-left: 3px solid var(--primary-navy);
+            background: white;
+            box-shadow: var(--shadow-subtle);
+        }
+        .service-header { display: flex; align-items: center; gap: 15px; margin-bottom: 12px; }
+        .service-header i { font-size: 1.5rem; color: var(--accent-gold); }
+        .service-header h3 { font-size: 1.15rem; margin: 0; }
+        .service-card p { font-size: 0.95rem; color: var(--text-gray); margin: 0; }
+
+        /* --- 6. PROCESS --- */
+        .process { background-color: var(--primary-navy); color: white; }
+        .process .section-header h2, .process .section-header p { color: white; }
+        .process .section-header p { opacity: 0.8; }
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+        .process-step { position: relative; }
+        .process-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid var(--accent-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+        }
+        .process-step h4 { color: white; margin-bottom: 10px; font-family: 'Inter', sans-serif; }
+        .process-step p { font-size: 0.9rem; opacity: 0.8; }
+
+        /* --- 7. SAMPLES --- */
+        .sample-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        .sample-card {
+            background: white;
+            border: 1px solid var(--border-light);
+            border-radius: 4px;
+            padding: 25px;
+            position: relative;
+        }
+        .sample-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            align-items: start;
+        }
+        .sample-icon { font-size: 2rem; color: #DC2626; /* PDF Red */ }
+        .sample-meta {
+            font-size: 0.8rem;
+            color: var(--text-gray);
+            margin-bottom: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .meta-tag { background: #F3F4F6; padding: 2px 8px; border-radius: 4px; font-weight: 500; }
+        .sample-title { font-weight: 600; color: var(--primary-navy); margin-bottom: 15px; line-height: 1.4; display: block; }
+        .sample-actions { display: flex; gap: 10px; margin-top: 20px; }
+        
+        .disclaimer-box {
+            background-color: #FEFCE8;
+            border: 1px solid #FDE047;
+            color: #854D0E;
+            padding: 15px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* --- 8. REVIEWS --- */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .review-card {
+            background: white;
+            padding: 25px;
+            border: 1px solid var(--border-light);
+            border-radius: 4px;
+        }
+        .review-stars { color: var(--accent-gold); font-size: 0.9rem; margin-bottom: 10px; }
+        .review-context {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--primary-navy);
+            font-weight: 700;
+            margin-bottom: 10px;
+            display: block;
+        }
+        .review-text { font-style: italic; color: var(--text-gray); font-size: 0.95rem; margin-bottom: 15px; }
+
+        /* --- 9. MID-FUNNEL TRUST --- */
+        .mid-trust {
+            background-color: white;
+            border-top: 4px solid var(--primary-navy);
+            border-bottom: 1px solid var(--border-light);
+            text-align: center;
+        }
+        .trust-icons-row {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        .trust-icon-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            font-weight: 500;
+            color: var(--primary-navy);
+        }
+        .trust-icon-item i { font-size: 1.5rem; color: var(--accent-gold); }
+
+        /* --- 10. FAQ --- */
+        .faq-container { max-width: 800px; margin: 0 auto; }
+        .faq-item {
+            border: 1px solid var(--border-light);
+            margin-bottom: 10px;
+            border-radius: 4px;
+            background: white;
+        }
+        .faq-question {
+            padding: 20px;
+            font-weight: 600;
+            color: var(--primary-navy);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-answer {
+            padding: 0 20px 20px 20px;
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            display: none;
+            border-top: 1px solid #f3f4f6;
+            margin-top: 0;
+            padding-top: 15px;
+        }
+        .faq-item.active .faq-answer { display: block; }
+        .faq-item.active .faq-question i { transform: rotate(45deg); }
+
+        /* --- 11. FINAL CONVERSION --- */
+        .final-cta {
+            background-color: var(--primary-navy);
+            color: white;
+            text-align: center;
+        }
+        .final-cta h2 { color: white; }
+        .final-cta p { color: rgba(255,255,255,0.8); max-width: 600px; margin: 0 auto 30px auto; }
+        .cta-buttons-row {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .btn-white { background: white; color: var(--primary-navy); }
+        .btn-white:hover { background: #f3f4f6; }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #0F172A;
+            color: #94A3B8;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+            .hero h1 { font-size: 2.2rem; }
+            .hero-actions { flex-direction: column; }
+            .btn { width: 100%; }
+            .trust-bar .container { justify-content: center; }
+            .auth-grid { grid-template-columns: 1fr; }
+            
+            /* Calculator Responsive */
+            .calc-body { grid-template-columns: 1fr; }
+            .calc-footer { flex-direction: column-reverse; gap: 15px; align-items: stretch; text-align: center; }
+            .calc-result-text { max-width: 100%; }
+            .calc-price-display { text-align: center; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .calc-cta-wrapper { flex-direction: column; }
+            .academic-context-grid { grid-template-columns: 1fr; }
+
+            .cta-buttons-row { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="trust-bar">
+        <div class="container">
+            <div class="trust-item">
+                <i class="fa-solid fa-shield-halved"></i> Structured academic workflow
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-star"></i> 4.9/5 based on student feedback
+            </div>
+            <a href="https://wa.me/923229250503" class="trust-link">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp Consultation
+            </a>
+        </div>
+    </div>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Thesis Help Pakistan — Structured Academic Assistance</h1>
+                <div class="hero-lead">
+                    Professional research consultancy for BS, MS, and PhD students. Focused on methodology, clarity, and university standards.
+                </div>
+                
+                <div class="reassurance-list">
+                    <div class="reassurance-item">
+                        <i class="fa-solid fa-university"></i> Aligned with university research standards
+                    </div>
+                    <div class="reassurance-item">
+                        <i class="fa-solid fa-list-check"></i> Review-based workflow with structured feedback
+                    </div>
+                    <div class="reassurance-item">
+                        <i class="fa-solid fa-lock"></i> Confidential handling of all materials
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <button onclick="document.getElementById('calculator').scrollIntoView({behavior: 'smooth'})" class="btn btn-navy">
+                        <i class="fa-regular fa-file-lines"></i> Request Academic Assistance
+                    </button>
+                    <a href="https://wa.me/923229250503" class="btn btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp Consultation
+                    </a>
+                </div>
+            </div>
+
+            <div class="video-placeholder">
+    <video controls>
+        <source src="assets/hh.mp4" type="video/mp4">
+    </video>
+</div>
+
+        </div>
+    </section>
+
+    <section class="section-padding authority">
+        <div class="container">
+            <div class="section-header">
+                <h2>An Institutional Approach to Support</h2>
+                <p>We prioritize academic integrity and methodological rigor over speed.</p>
+            </div>
+            <div class="auth-grid">
+                <div class="auth-card">
+                    <div class="auth-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                    <h3>Methodology-Aware</h3>
+                    <p>Support focused on research design, variable alignment, and feasibility.</p>
+                </div>
+                <div class="auth-card">
+                    <div class="auth-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                    <h3>Review-Led Quality</h3>
+                    <p>Each document undergoes structured review for clarity and academic tone.</p>
+                </div>
+                <div class="auth-card">
+                    <div class="auth-icon"><i class="fa-solid fa-user-shield"></i></div>
+                    <h3>Confidential Handling</h3>
+                    <p>Controlled access, minimal data retention, and professional discretion.</p>
+                </div>
+                <div class="auth-card">
+                    <div class="auth-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>University Standards</h3>
+                    <p>APA, MLA, Chicago, Harvard, and department-specific guidelines supported.</p>
+                </div>
+                <div class="auth-card">
+                    <div class="auth-icon"><i class="fa-regular fa-calendar-check"></i></div>
+                    <h3>Deadline Planning</h3>
+                    <p>Work is planned around realistic timelines to allow sufficient time for review and refinement.</p>
+                </div>
+                <div class="auth-card">
+                    <div class="auth-icon"><i class="fa-solid fa-list-check"></i></div>
+                    <h3>Transparent Scope</h3>
+                    <p>Research depth and deliverables are clearly defined at consultation to align expectations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="calculator-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Academic Fee Estimator</h2>
+                <p>An indicative guide based on academic level and workflow requirements.</p>
+            </div>
+            
+            <div class="calc-wrapper">
+                <div class="calc-body">
+                    <div class="calc-field">
+                        <label for="calc-level">Academic Level</label>
+                        <select id="calc-level" class="calc-input" onchange="calculateFee()">
+                            <option value="BS">BS (Undergraduate)</option>
+                            <option value="MS">MS / M.Sc / MBA</option>
+                            <option value="MPhil">MPhil (Research)</option>
+                            <option value="PhD">PhD (Doctorate)</option>
+                        </select>
+                    </div>
+
+                    <div class="calc-field">
+                        <label for="calc-type">Work Type</label>
+                        <select id="calc-type" class="calc-input" onchange="calculateFee()">
+                            <option value="Assignment">Course Assignment</option>
+                            <option value="Synopsis">Synopsis / Abstract (Fixed)</option>
+                            <option value="Proposal">Research Proposal</option>
+                            <option value="Literature">Literature Review</option>
+                            <option value="Article">Research Article</option>
+                            <option value="Thesis">Thesis / Dissertation</option>
+                        </select>
+                    </div>
+
+                    <div class="calc-field">
+                        <label for="calc-pages" id="label-pages">Number of Pages</label>
+                        <input type="number" id="calc-pages" class="calc-input" value="10" min="1" max="300" oninput="calculateFee()">
+                    </div>
+
+                    <div class="calc-field">
+                        <label for="calc-citation">Citation Style</label>
+                        <select id="calc-citation" class="calc-input" onchange="calculateFee()">
+                            <option value="Standard">APA / MLA / Harvard</option>
+                            <option value="Complex">Chicago / IEEE / Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="calc-footer">
+                    <div class="calc-result-text">
+                        <i class="fa-solid fa-circle-info"></i>
+                        <span>This estimate is indicative only. Final charges depend on topic complexity, research methodology, and depth of analysis.</span>
+                    </div>
+                    <div class="calc-price-display">
+                        <span class="price-label">Estimated Academic Fee</span>
+                        <div id="price-output" class="price-value">PKR 5,000</div>
+                    </div>
+                </div>
+
+                <div class="calc-contact-section">
+                    
+                    <h4 class="contact-header">Finalize Your Quote Request</h4>
+                    <div class="contact-grid">
+                        <input type="text" id="contact-name" class="calc-input" placeholder="Full Name (Required)">
+                        <input type="email" id="contact-email" class="calc-input" placeholder="Email Address (Required)">
+                        <input type="text" id="contact-whatsapp" class="calc-input" placeholder="WhatsApp (Optional)">
+                    </div>
+
+                    <div class="academic-context-block">
+                        <div class="academic-context-grid">
+                            <input type="text" id="research-topic" class="calc-input" placeholder="Research Topic / Working Title (Optional)">
+                            <textarea id="research-requirements" class="calc-textarea" placeholder="Specific requirements, instructions, or university guidelines..."></textarea>
+                        </div>
+                    </div>
+
+                    <div id="submission-feedback" style="display:none;"></div>
+                </div>
+            </div>
+
+            <div class="calc-cta-wrapper">
+                <button onclick="submitQuote()" id="btn-submit" class="btn btn-navy btn-sm">Request a Formal Academic Quote</button>
+                <a href="https://wa.me/923229250503" class="link-subtle">Discuss Your Requirements</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-offwhite">
+        <div class="container">
+            <div class="section-header">
+                <h2>Academic Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-header">
+                        <i class="fa-regular fa-file-lines"></i>
+                        <h3>Thesis Support</h3>
+                    </div>
+                    <p>Chapter structuring, clarity refinement, and consistency checks.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-header">
+                        <i class="fa-solid fa-scroll"></i>
+                        <h3>Research Proposals</h3>
+                    </div>
+                    <p>Objectives, research questions, and methodology alignment.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-header">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <h3>Literature Review</h3>
+                    </div>
+                    <p>Thematic synthesis, gap analysis, and citation consistency.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-header">
+                        <i class="fa-solid fa-quote-right"></i>
+                        <h3>Formatting</h3>
+                    </div>
+                    <p>Strict APA, MLA, Chicago, Harvard, IEEE compliance.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-header">
+                        <i class="fa-solid fa-pen-to-square"></i>
+                        <h3>Editing</h3>
+                    </div>
+                    <p>Academic tone, grammar, and coherence improvement.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-header">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <h3>Data Analysis</h3>
+                    </div>
+                    <p>Interpretation guidance (SPSS / R / Python) and reporting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding process">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Academic Workflow</h2>
+                <p>A transparent process designed to reduce anxiety.</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="process-icon"><i class="fa-solid fa-comments"></i></div>
+                    <h4>1. Consultation</h4>
+                    <p>We clarify requirements, formatting guidelines, and timelines.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon"><i class="fa-solid fa-pen-fancy"></i></div>
+                    <h4>2. Assignment</h4>
+                    <p>Drafting or refinement using formal academic structure.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <h4>3. Review Loop</h4>
+                    <p>Clarity, referencing, formatting, and coherence checks.</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon"><i class="fa-solid fa-box-open"></i></div>
+                    <h4>4. Delivery</h4>
+                    <p>Structured submission with revision scope where applicable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-offwhite">
+    <div class="container">
+        <div class="section-header">
+            <h2>Academic Work Samples</h2>
+            <p>Examples demonstrating our structure and formatting standards.</p>
+        </div>
+
+        <div class="sample-grid">
+
+            <!-- ASSIGNMENT SAMPLE -->
+            <div class="sample-card">
+                <div class="sample-header">
+                    <span class="sample-title">Assignment Sample: Quantitative Data Analysis</span>
+                    <i class="fa-regular fa-file-pdf sample-icon"></i>
+                </div>
+                <div class="sample-meta">
+                    <span class="meta-tag">BS Level</span>
+                    <span class="meta-tag">Business / Economics</span>
+                    <span class="meta-tag">APA Style</span>
+                </div>
+                <div class="sample-actions">
+                    <a href="samples/Assignment.pdf" class="btn btn-navy btn-sm" style="flex:1;" download>
+                        Download PDF
+                    </a>
+                    <a href="#calculator" class="btn btn-outline btn-sm">
+                        Request Similar
+                    </a>
+                </div>
+            </div>
+
+            <!-- RESEARCH PAPER SAMPLE -->
+            <div class="sample-card">
+                <div class="sample-header">
+                    <span class="sample-title">Research Paper: Quality Management Systems</span>
+                    <i class="fa-regular fa-file-pdf sample-icon"></i>
+                </div>
+                <div class="sample-meta">
+                    <span class="meta-tag">MS Level</span>
+                    <span class="meta-tag">Management / Engineering</span>
+                    <span class="meta-tag">Harvard Style</span>
+                </div>
+                <div class="sample-actions">
+                    <a href="samples/Research-Paper.pdf" class="btn btn-navy btn-sm" style="flex:1;" download>
+                        Download PDF
+                    </a>
+                    <a href="#calculator" class="btn btn-outline btn-sm">
+                        Request Similar
+                    </a>
+                </div>
+            </div>
+
+            <!-- THESIS SAMPLE -->
+            <div class="sample-card">
+                <div class="sample-header">
+                    <span class="sample-title">Thesis Sample: Employee Performance & Retention</span>
+                    <i class="fa-regular fa-file-pdf sample-icon"></i>
+                </div>
+                <div class="sample-meta">
+                    <span class="meta-tag">MPhil / PhD Level</span>
+                    <span class="meta-tag">Business Administration</span>
+                    <span class="meta-tag">APA Style</span>
+                </div>
+                <div class="sample-actions">
+                    <a href="samples/Thesis.pdf" class="btn btn-navy btn-sm" style="flex:1;" download>
+                        Download PDF
+                    </a>
+                    <a href="#calculator" class="btn btn-outline btn-sm">
+                        Request Similar
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="disclaimer-box">
+            <i class="fa-solid fa-circle-info" style="margin-top: 2px;"></i>
+            <div>
+                <strong>Academic Notice:</strong>
+                Downloaded samples are provided solely to demonstrate academic structure,
+                formatting, and citation standards. Full documents are shared only during formal consultation.
+            </div>
+        </div>
+    </div>
+</section>
+
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Student Feedback</h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <span class="review-context">PhD Management • Islamabad</span>
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"The structured guidance helped me finalize my methodology chapter. The references were accurate and up to date."</p>
+                    <strong>— Ayesha K.</strong>
+                </div>
+                <div class="review-card">
+                    <span class="review-context">MS Sociology • Lahore</span>
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Very professional. They followed the APA 7 guidelines perfectly. Highly recommended for busy researchers."</p>
+                    <strong>— Bilal H.</strong>
+                </div>
+                <div class="review-card">
+                    <span class="review-context">BS Computer Science • Karachi</span>
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Proofreading service was excellent. They improved the academic tone without changing my technical meaning."</p>
+                    <strong>— Saad M.</strong>
+                </div>
+            </div>
+            
+            <p class="text-center" style="margin-top: 30px; font-size: 0.85rem; color: var(--text-gray); opacity: 0.8;">
+                <i class="fa-solid fa-shield-heart"></i> Feedback reflects guidance quality. Reviews do not imply grade guarantees.
+            </p>
+        </div>
+    </section>
+
+    <section class="section-padding mid-trust">
+        <div class="container">
+            <div class="section-header">
+                <h2>A Safe, Professional Path to Clarity</h2>
+            </div>
+            <div class="trust-icons-row">
+                <div class="trust-icon-item">
+                    <i class="fa-solid fa-lock"></i> Confidential
+                </div>
+                <div class="trust-icon-item">
+                    <i class="fa-solid fa-list-check"></i> Review-Based
+                </div>
+                <div class="trust-icon-item">
+                    <i class="fa-solid fa-university"></i> University-Aligned
+                </div>
+            </div>
+            <div class="cta-buttons-row">
+                <button onclick="document.getElementById('calculator').scrollIntoView({behavior: 'smooth'})" class="btn btn-navy">
+                    Request Confidential Quote
+                </button>
+                <a href="https://wa.me/923229250503" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp Consultation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-offwhite">
+        <div class="container faq-container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Do you provide thesis help for PhD students? <i class="fa-solid fa-plus"></i></div>
+                <div class="faq-answer">Yes. We provide structured academic consultancy for PhD-level research, including proposal refinement, methodology alignment, and review-based document improvement.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Is this service confidential? <i class="fa-solid fa-plus"></i></div>
+                <div class="faq-answer">Yes. All academic materials are handled confidentially with controlled access and professional discretion. We do not share client data.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Do you guarantee grades? <i class="fa-solid fa-plus"></i></div>
+                <div class="faq-answer">No. We provide academic guidance and structured support to improve the quality of your work, but we do not guarantee academic outcomes or specific grades.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">What referencing styles do you support? <i class="fa-solid fa-plus"></i></div>
+                <div class="faq-answer">We work with all major styles including APA, MLA, Chicago, Harvard, IEEE, and institution-specific formats.</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="final-cta" class="section-padding final-cta">
+        <div class="container">
+            <h2>Professional Academic Support</h2>
+            <p>If you require structured assistance that respects university standards, confidentiality, and academic integrity, let's discuss your scope.</p>
+            <div class="cta-buttons-row">
+                <a href="#consult" class="btn btn-white">Request Academic Support</a>
+                <a href="https://wa.me/923229250503" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp Consultation
+                </a>
+            </div>
+            <div style="margin-top: 30px; font-size: 0.9rem; opacity: 0.7;">
+                No exaggerated promises. Clear scope. Professional guidance.
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Thesis Help Pakistan. All Rights Reserved.</p>
+            <p style="margin-top: 10px; opacity: 0.6;">Privacy Policy | Terms of Service | Fair Use Policy</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+                
+                // Close all others
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                
+                // Toggle current
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // 🧮 Smart Compact Calculator Logic
+        function calculateFee() {
+            // Inputs
+            const level = document.getElementById('calc-level').value;
+            const workType = document.getElementById('calc-type').value;
+            const pagesInput = document.getElementById('calc-pages');
+            let pages = parseInt(pagesInput.value) || 0;
+            const citation = document.getElementById('calc-citation').value;
+
+            // Logic Handling for Synopsis (Fixed Price Rule)
+            if (workType === 'Synopsis') {
+                pagesInput.disabled = true;
+                pagesInput.value = ""; // Clear pages for clarity
+                document.getElementById('label-pages').innerText = "Pages (Not Applicable)";
+            } else {
+                pagesInput.disabled = false;
+                if(pages === 0 || isNaN(pages)) { pages = 10; pagesInput.value = 10; }
+                document.getElementById('label-pages').innerText = "Number of Pages";
+            }
+
+            let price = 0;
+
+            // 1. Fixed Pricing (Synopsis)
+            if (workType === 'Synopsis') {
+                if (level === 'BS') price = 5000;
+                else if (level === 'MS') price = 8000;
+                else if (level === 'MPhil') price = 10000;
+                else if (level === 'PhD') price = 20000;
+            }
+            // 2. Course Assignment Pricing
+            else if (workType === 'Assignment') {
+                let rate = 0;
+                if (level === 'BS') rate = 300;
+                else if (level === 'MS') rate = 400;
+                else if (level === 'MPhil') rate = 500;
+                else if (level === 'PhD') rate = 800;
+                
+                price = rate * pages;
+            }
+            // 3. Standard Academic Pricing
+            else {
+                let rate = 0;
+                if (level === 'BS') rate = 500;
+                else if (level === 'MS') rate = 600;
+                else if (level === 'MPhil') rate = 700;
+                else if (level === 'PhD') rate = 1000;
+                
+                price = rate * pages;
+            }
+
+            // 4. Citation Complexity Adjustment
+            if (citation === 'Complex') {
+                price = price * 1.08; // Add 8% for complex styles
+            }
+
+            // Rounding to nearest 100
+            price = Math.round(price / 100) * 100;
+
+            // Formatting
+            const formatter = new Intl.NumberFormat('en-PK');
+            document.getElementById('price-output').innerText = "PKR " + formatter.format(price);
+        }
+
+        // Initialize on load
+        window.onload = calculateFee;
+
+        // 🚀 SUBMIT QUOTE TO GOOGLE SHEETS
+        function submitQuote() {
+            // 1. Gather Data
+            const name = document.getElementById('contact-name').value;
+            const email = document.getElementById('contact-email').value;
+            const whatsapp = document.getElementById('contact-whatsapp').value;
+            
+            // New Academic Context Data
+            const topic = document.getElementById('research-topic').value;
+            const requirements = document.getElementById('research-requirements').value;
+            
+            // Calculator Data
+            const level = document.getElementById('calc-level').value;
+            const type = document.getElementById('calc-type').value;
+            const pages = document.getElementById('calc-pages').value;
+            const citation = document.getElementById('calc-citation').value;
+            const estimatedPrice = document.getElementById('price-output').innerText;
+
+            // 2. Validate
+            if (!name || !email) {
+                alert("Please enter your Name and Email Address.");
+                return;
+            }
+
+            // 3. UI Feedback
+            const btn = document.getElementById('btn-submit');
+            const feedback = document.getElementById('submission-feedback');
+            btn.innerText = "Sending Quote...";
+            btn.disabled = true;
+
+            // 4. Construct Payload
+            const payload = {
+                timestamp: new Date().toISOString(),
+                name: name,
+                email: email,
+                whatsapp: whatsapp,
+                academicLevel: level,
+                workType: type,
+                pages: pages,
+                citationStyle: citation,
+                estimatedPrice: estimatedPrice,
+                researchTopic: topic,
+                requirements: requirements
+            };
+
+            // 5. POST to GAS Endpoint
+            const endpoint = "https://script.google.com/macros/s/AKfycbzZI4wWkLN-R1vwjqG9kOCzemzj5rzMBwwPR-6MynrA6GhBPVW3FcSV-1vU0vqqnsJJ1Q/exec";
+
+            fetch(endpoint, {
+                method: "POST",
+                mode: "no-cors",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(payload)
+            })
+            .then(() => {
+                // Success Handling
+                feedback.style.display = 'block';
+                feedback.className = 'feedback-success';
+                feedback.innerText = "Quote Request Sent Successfully! We will contact you shortly.";
+                btn.innerText = "Request Sent";
+                
+                // Clear fields
+                document.getElementById('contact-name').value = "";
+                document.getElementById('contact-email').value = "";
+                document.getElementById('contact-whatsapp').value = "";
+                document.getElementById('research-topic').value = "";
+                document.getElementById('research-requirements').value = "";
+            })
+            .catch(error => {
+                feedback.style.display = 'block';
+                feedback.className = 'feedback-error';
+                feedback.innerText = "Error sending request. Please WhatsApp us directly.";
+                console.error("Error:", error);
+                btn.disabled = false;
+                btn.innerText = "Try Again";
+            });
+        }
+    </script>
+</body>
+</html>
